@@ -990,8 +990,8 @@ Oglądanie po umówieniu. Rzut mieszkania i dokumenty przesyłamy na życzenie.`
   livingRooms: 1,
 
   // ── Floor & Building ─────────────────────────────────────
-  floor:       2,
-  totalFloors: null,
+  floor:       3,   // first residential floor = 3rd above ground (developer's contract numbering says 2)
+  totalFloors: 9,
   yearBuilt:   null,
   actSixteen:  null,   // Act 14 issued Aug 2026, Act 16 expected H2 2028
 
@@ -1008,7 +1008,7 @@ Oglądanie po umówieniu. Rzut mieszkania i dokumenty przesyłamy na życzenie.`
   // ── Descriptions ─────────────────────────────────────────
   description: `One-bedroom apartment (two rooms) in the new Bizzare residential building in Burgas, next to the Metro store and the Slaveykov district. The building is under construction: Act 14 (completed shell) was issued in August 2026 and Act 16 (permission to use) is expected in the second half of 2028.
 
-- Apartment A06, 2nd floor
+- Apartment A06, first residential floor (3rd level above ground of 9; levels 1–2 are shops and offices)
 - 69.98 m² including the share of common parts, 60.51 m² net
 - Living room with kitchenette: 24.67 m²
 - Bedroom: 13.05 m²
@@ -1023,7 +1023,7 @@ The seller is looking for a quick sale. The pictures show the developer's render
 
   descriptionRu: `Двухкомнатная квартира (одна спальня) в новом жилом доме Bizzare в Бургасе, рядом с магазином Метро и ж.к. Славейков. Дом строится: Акт 14 (готовая коробка здания) получен в августе 2026 года, Акт 16 (ввод в эксплуатацию) ожидается во второй половине 2028 года.
 
-- Квартира A06, 2 этаж
+- Квартира A06, первый жилой этаж (3-й надземный из 9; на 1–2 этажах магазины и офисы)
 - 69,98 м² с долей общих частей, чистая площадь 60,51 м²
 - Гостиная с кухонным боксом: 24,67 м²
 - Спальня: 13,05 м²
@@ -1038,7 +1038,7 @@ The seller is looking for a quick sale. The pictures show the developer's render
 
   descriptionBg: `Двустаен апартамент в новата жилищна сграда Bizzare в Бургас, до магазин Метро и ж.к. Славейков. Сградата е в строеж: Акт 14 (груб строеж) е издаден през август 2026 г., а Акт 16 (разрешение за ползване) се очаква през втората половина на 2028 г.
 
-- Апартамент A06, 2 етаж
+- Апартамент A06, първи жилищен етаж (3-ти надземен от 9; на етажи 1–2 са магазини и офиси)
 - 69,98 м² с идеалните части, чиста площ 60,51 м²
 - Дневна с кухненски бокс: 24,67 м²
 - Спалня: 13,05 м²
@@ -1053,7 +1053,7 @@ The seller is looking for a quick sale. The pictures show the developer's render
 
   descriptionDe: `Zweizimmerwohnung (ein Schlafzimmer) im neuen Wohnhaus Bizzare in Burgas, direkt beim Metro-Markt und beim Viertel Slaveykov. Das Gebäude ist im Bau: Akt 14 (Rohbau fertiggestellt) wurde im August 2026 ausgestellt, Akt 16 (Nutzungsgenehmigung) wird in der zweiten Jahreshälfte 2028 erwartet.
 
-- Wohnung A06, 2. Stock
+- Wohnung A06, erste Wohnetage (3. oberirdisches Geschoss von 9; in den Geschossen 1–2 befinden sich Läden und Büros)
 - 69,98 m² einschließlich Anteil an den Gemeinschaftsflächen, 60,51 m² Wohnfläche
 - Wohnzimmer mit Kochnische: 24,67 m²
 - Schlafzimmer: 13,05 m²
@@ -1068,7 +1068,7 @@ Der Verkäufer möchte zügig verkaufen. Die Bilder zeigen Visualisierungen des 
 
   descriptionIt: `Bilocale (una camera da letto) nel nuovo edificio residenziale Bizzare a Burgas, accanto al punto vendita Metro e al quartiere Slaveykov. L'edificio è in costruzione: l'Atto 14 (struttura al grezzo completata) è stato rilasciato nell'agosto 2026 e l'Atto 16 (agibilità) è previsto per la seconda metà del 2028.
 
-- Appartamento A06, 2° piano
+- Appartamento A06, primo piano residenziale (3° livello fuori terra su 9; ai livelli 1–2 negozi e uffici)
 - 69,98 m² con la quota delle parti comuni, 60,51 m² netti
 - Soggiorno con angolo cottura: 24,67 m²
 - Camera da letto: 13,05 m²
@@ -1083,7 +1083,7 @@ Il venditore desidera vendere in tempi brevi. Le immagini mostrano i rendering d
 
   descriptionPl: `Mieszkanie dwupokojowe (jedna sypialnia) w nowym budynku mieszkalnym Bizzare w Burgas, obok sklepu Metro i osiedla Slaveykov. Budynek jest w budowie: Akt 14 (stan surowy) został wydany w sierpniu 2026 roku, a Akt 16 (pozwolenie na użytkowanie) przewidywany jest w drugiej połowie 2028 roku.
 
-- Mieszkanie A06, 2 piętro
+- Mieszkanie A06, pierwsza kondygnacja mieszkalna (3. kondygnacja nadziemna z 9; na kondygnacjach 1–2 sklepy i biura)
 - 69,98 m² z udziałem w częściach wspólnych, 60,51 m² powierzchni netto
 - Salon z aneksem kuchennym: 24,67 m²
 - Sypialnia: 13,05 m²
