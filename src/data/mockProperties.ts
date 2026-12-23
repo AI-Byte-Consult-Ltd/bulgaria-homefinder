@@ -622,7 +622,7 @@ Un asset europeo costiero che combina lifestyle e rendimento misurabile.`,
   titlePl: 'Dom piętrowy 112 m² z działką 1 910 m² | wieś Zornitsa, obwód Burgas',
 
   // ── Price & Location ─────────────────────────────────────
-  price:    26900,
+  price:    22000,
   location:   'Zornitsa, Sredets Municipality, Burgas Region',
   locationRu: 'с. Зорница, община Средец, Бургасская область',
   locationBg: 'с. Зорница, общ. Средец, обл. Бургас',
@@ -765,7 +765,7 @@ Oglądanie po umówieniu. Dokumenty własności i szkic działki przesyłamy na 
   titlePl: 'Mieszkanie dwupokojowe po remoncie na 16 piętrze, wynajęte za 450 € miesięcznie | Slaveykov, Burgas',
 
   // ── Price & Location ─────────────────────────────────────
-  price:    134680,
+  price:    129500,
   location:   'Burgas, Slaveykov District',
   locationRu: 'Бургас, ж.к. Славейков',
   locationBg: 'Бургас, ж.к. Славейков',
@@ -956,7 +956,7 @@ Oglądanie po umówieniu. Rzut mieszkania i dokumenty przesyłamy na życzenie.`
   titlePl: 'Mieszkanie dwupokojowe 69,98 m² w nowym budynku Bizzare przy Metro | Burgas',
 
   // ── Price & Location ─────────────────────────────────────
-  price:    116032,
+  price:    116000,
   location:   'Burgas, near Metro and Slaveykov District',
   locationRu: 'Бургас, у Метро и ж.к. Славейков',
   locationBg: 'Бургас, до Метро и ж.к. Славейков',
